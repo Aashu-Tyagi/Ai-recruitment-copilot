@@ -1,0 +1,60 @@
+# AI Recruitment Copilot
+
+An AI-powered recruitment assistant that helps recruiters analyze resumes, calculate ATS scores, generate interview questions, and automate hiring workflows using Generative AI.
+
+---
+
+## Features
+
+- Resume Upload (PDF)
+- Resume Parsing
+- AI Resume Analysis
+- ATS Score Calculation
+- Job Description Matching
+- AI Interview Question Generation
+- Zapier Workflow Automation
+- Google Sheets Integration
+- Gmail Notifications
+- Slack Notifications
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React
+- Tailwind CSS
+
+### Backend
+- FastAPI
+- Python
+
+### AI
+- Google Gemini API
+
+### Database
+- SQLite
+
+### Automation
+- Zapier
+
+---
+
+## Project Structure
+
+```
+AI-recruitment-copilot/
+│
+├── backend/
+├── frontend/
+├── docs/
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 📌 Project Status
+
+ Currently under development.
